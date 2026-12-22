@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- The description now says that Kotlin files need a Kotlin extension.
+
 ## 0.1.0
 
 First version.

@@ -25,6 +25,11 @@ Open a file, and the queries in it have colors. They are taken from your theme. 
 | **GraphQL** | Queries, mutations, fragments and schemas |
 | **MongoDB** | Filters and aggregation steps, with single quotes, names without quotes, and `?0` |
 
+**Kotlin needs a Kotlin extension**, such as
+[Kotlin by JetBrains](https://marketplace.visualstudio.com/items?itemName=JetBrains.kotlin-server). VS Code and Cursor do
+not know the language on their own, and Query Lens then does nothing in `.kt` files. Java, TypeScript and JavaScript work
+without anything else.
+
 If the GraphQL extension already colors your `gql` templates, Query Lens leaves them to it.
 
 ## Format
