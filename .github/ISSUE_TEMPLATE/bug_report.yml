@@ -1,0 +1,23 @@
+name: Something went wrong
+description: A query that is not found, has wrong colors, or is formatted badly.
+labels: [bug]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Where
+      options: [Colors, A query is not found, Normal text is taken as a query, Format Query, Open Query Beside, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: A short piece of code with the query helps most. Please change private names first.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Language of the code, system, editor and Query Lens versions
+      placeholder: "Kotlin, macOS, Cursor 3.x, Query Lens 0.1.0"
